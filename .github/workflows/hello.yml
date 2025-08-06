@@ -1,0 +1,11 @@
+name: Hello Workflow
+
+on:
+  workflow_dispatch:  # Cho phép nhấn nút để chạy thủ công
+
+jobs:
+  hello_job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: In lời chào
+        run: echo "Hello, GitHub Actions!"
